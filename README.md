@@ -1,8 +1,8 @@
-# 👋 Hi, I’m Ahmed Osman
+# 👋 Hi, I'm Ahmed Osman
 
-💼 Self-taught Developer with a strong foundation in problem-solving and real-world project building.  
-🚀 Focused on building scalable, user-centered web applications.  
-📊 Background in Accounting & Bookkeeping — bringing analytical thinking into tech.  
+💻 **Self-taught Developer** passionate about building practical, user-centered software solutions.  
+🚀 Focused on developing scalable web applications and solving real-world problems through technology.  
+📊 Background in Accounting & Bookkeeping, bringing analytical thinking and business understanding into software development.
 
 ---
 
@@ -12,35 +12,53 @@
 - HTML5, CSS3, JavaScript (ES6+)
 - React.js
 - Tailwind CSS
-- Supabase
+- Vite
 
-### 📌 Business & Tools
+### 📌 Backend & Database
+- Supabase
+- PostgreSQL
+- Authentication & Row Level Security (RLS)
+
+### 📌 Business & Productivity Tools
 - QuickBooks
 - Sage 50
 - Point of Sale (POS) Systems
 - Microsoft Excel
+- Git & GitHub
 
 ---
 
 ## 🚀 Featured Projects
 
-- 🌍 [**WorldSense** – Geography Learning Platform](https://worldsense.vercel.app/)  
-  Interactive educational platform combining maps, quizzes, and real-time data.
+### 🏫 [Dugsera Schools OS](https://dugsera-schools.netlify.app/)
+**A School Management System built from scratch.**
 
-- ✅ [**FlowDesk** – Modern Todo App](https://flowdesk-v1.netlify.app/)  
-  Clean productivity tool focused on usability and performance.
+An independent software project focused on building a digital platform for managing school operations.
 
-- 🏨 [**The Wild Oasis** - A hotel management application built with React](https://the-hidden-oasis.netlify.app/)
-   This project was completed as part of Jonas Schmedtmann’s Ultimate React Course.
+- Developed independently from May 2026 to November 2026.
+- Built while balancing school responsibilities and part-time work, dedicating a limited number of hours each day.
+- Developed using React, Tailwind CSS, and Supabase.
+- Includes an administrative dashboard, authentication, protected admin access, and database-backed management features.
 
-- 📱 [**NeoPhone** – Product Landing Page](https://neo-phone.netlify.app/)  
-  High-conversion UI/UX landing page design.
+**Project status:** Development currently paused.
 
-- 🏢 [**Repair Company Website**](https://ikaaycenter.netlify.app)  
-  Real client project focused on business presence and usability.
+### 🌍 [WorldSense – Geography Learning Platform](https://worldsense.vercel.app/)
+Interactive educational platform combining maps, quizzes, and real-time data.
 
-- 🧮 [**Calculator App**](https://ahmedkessi.github.io/Calculator/)  
-  Functional and responsive web-based calculator.
+### ✅ [FlowDesk – Modern Todo App](https://flowdesk-v1.netlify.app/)
+A clean productivity tool focused on usability and performance.
+
+### 🏨 [The Wild Oasis](https://the-hidden-oasis.netlify.app/)
+A hotel management application built with React as part of Jonas Schmedtmann's Ultimate React Course.
+
+### 📱 [NeoPhone – Product Landing Page](https://neo-phone.netlify.app/)
+A modern product landing page focused on presentation and user experience.
+
+### 🏢 [Ikaay Center – Repair Company Website](https://ikaaycenter.netlify.app/)
+A real client project focused on establishing a professional business presence online.
+
+### 🧮 [Calculator App](https://ahmedkessi.github.io/Calculator/)
+A functional and responsive web-based calculator.
 
 🔗 [View All Projects](https://github.com/Ahmedkessi?tab=repositories)
 
@@ -48,17 +66,20 @@
 
 ## 📈 Current Focus
 
-- Mastering advanced React patterns (Compound Components, Hooks architecture)
-- Expanding into Next.js and modern React ecosystem tools (React Query, etc.)
-- Designing reusable, scalable component architectures
-- Improving code quality, readability, and maintainability
-- Strengthening debugging and real-world workflows (Git, problem-solving)
-- Building full-stack applications using Next.js, Tailwind CSS, and Supabase
+- Mastering advanced React patterns and component architecture.
+- Expanding into Next.js and TypeScript.
+- Exploring backend development with Node.js and Express.
+- Building full-stack applications with modern technologies.
+- Improving software architecture, debugging, and maintainable code.
+- Developing practical solutions for real-world business and educational needs.
+
 ---
 
 ## 📫 Contact
 
-- 📧 Email: ahmedisman616@gmail.com  
+- 📧 Email: ahmedisman616@gmail.com
 - 💻 GitHub: [@Ahmedkessi](https://github.com/Ahmedkessi)
 
 ---
+
+*Building consistently, learning continuously, and turning ideas into practical software.*
