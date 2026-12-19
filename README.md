@@ -42,7 +42,7 @@ An independent software project focused on building a digital platform for manag
 
 **Project status:** Development currently paused.
 
-### 🌍 [WorldSense – Geography Learning Platform](https://worldsense.vercel.app/)
+### 🌍 [WorldSense – Geography Learning Platform](https://worldsense.netlify.app/)
 Interactive educational platform combining maps, quizzes, and real-time data.
 
 ### ✅ [FlowDesk – Modern Todo App](https://flowdesk-v1.netlify.app/)
